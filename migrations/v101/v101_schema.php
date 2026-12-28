@@ -39,4 +39,14 @@ class v101_schema extends \phpbb\db\migration\migration
 			],
 		];
 	}
+
+	/**
+	 * Nothing to revert: the table is dropped by v100_schema
+	 *
+	 * @return array
+	 */
+	public function revert_schema()
+	{
+		return [];
+	}
 }
